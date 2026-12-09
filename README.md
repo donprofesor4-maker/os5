@@ -29,4 +29,4 @@ Pruebas: `node tests/entregas.cjs`, `node tests/registro.cjs`, `node tests/regis
 
 ## El guardián de mi escuela
 
-`actividades/guardian/` incluye un dibujo original de 38 × 38 con 12 colores. Con plantilla, valida cada color antes de pintar; sin plantilla, ofrece cuadrícula libre y modelo pequeño. Ambos modos conservan su propio dibujo en este navegador. Incluye nombre, misión escrita en la escuela y descarga PNG con el dibujo y los textos.
+`actividades/guardian/` incluye un dibujo original de 38 × 38 con 12 colores. Con plantilla, valida cada color y exige clic izquierdo para números pares y clic derecho para impares antes de pintar; sin plantilla, ofrece cuadrícula libre y modelo pequeño. Ambos modos conservan su propio dibujo en este navegador. Incluye nombre, misión escrita en la escuela y descarga PNG con el dibujo y los textos.
