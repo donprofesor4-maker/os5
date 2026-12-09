@@ -26,3 +26,7 @@ Verificación: `node tests/entregas.cjs` recorre los 36 encargos y comprueba err
 Entregas incluye acceso individual (nombre, grupo y clave de seis números), recuperación desde la nube y «Guardar y terminar clase» para registrar avances incompletos. Google Sheets conserva sesiones y evidencias, con resumen trimestral según encargos y fechas configurados por el profesor. Los seis retos avanzados se registran aparte. Cada encargo acreditado cuenta una sola vez por trimestre; los reportes repetidos no elevan la nota. El promedio es una propuesta para revisión docente. Ver [guía del registro](docente/REGISTRO.md).
 
 Pruebas: `node tests/entregas.cjs`, `node tests/registro.cjs`, `node tests/registro-cliente.cjs`. No incluir expedientes, códigos de clase ni credenciales en este repositorio.
+
+## El guardián de mi escuela
+
+`actividades/guardian/` incluye un dibujo original de 38 × 38 con 12 colores. Con plantilla, valida cada color antes de pintar; sin plantilla, ofrece cuadrícula libre y modelo pequeño. Ambos modos conservan su propio dibujo en este navegador. Incluye nombre, misión escrita en la escuela y descarga PNG con el dibujo y los textos.
